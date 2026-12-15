@@ -31,5 +31,6 @@
       "Name": "nemar-digestion-framework",
       "Description": "BrainVision BIDS conversion of the upstream raw OpenBCI CSV recordings; no signal processing applied"
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001684"
 }
