@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-15T03:51:50+00:00",
+  "generated_at": "2026-12-15T03:50:12+00:00",
   "dataset_id": "gest_bids",
   "dataset_title": "A Multimodal Physiological Dataset for Hand Gesture Classification for Prosthetic Control",
   "modality": "eeg",
@@ -207,7 +207,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261215T035137Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261215T034958Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -225,30 +225,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "1c909f67fe210953",
+      "cache_root": "c2a9b20ffcc6aeff",
       "complete": true
     },
-    "generated_at": "2026-12-15T03:51:37+00:00",
-    "invocation_id": "6a9f4441807e4bce9716459b36be795e",
+    "generated_at": "2026-12-15T03:49:58+00:00",
+    "invocation_id": "e85db3488d424d9fbfc2974c6c253ae4",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0003447532653808594,
-        "overview": 0.0011373460292816162,
-        "data_volume": 0.0032889991998672485,
-        "study_overview": 0.5846958309412003,
-        "sensor3d": 0.00025252997875213623,
-        "events": 0.12204118072986603,
-        "evoked": 5.364418029785156e-06,
-        "decoding": 3.159046173095703e-06,
-        "drop_grid": 2.518296241760254e-06,
-        "encoding": 2.4139881134033203e-06,
-        "connectivity": 2.5779008865356445e-06,
-        "config": 0.006273597478866577,
-        "runtime": 0.0001499950885772705
+        "verdict": 0.0004373788833618164,
+        "overview": 0.0015283375978469849,
+        "data_volume": 0.0036620497703552246,
+        "study_overview": 0.678774893283844,
+        "sensor3d": 0.0002808123826980591,
+        "events": 0.13495521247386932,
+        "evoked": 5.885958671569824e-06,
+        "decoding": 2.8908252716064453e-06,
+        "drop_grid": 2.4586915969848633e-06,
+        "encoding": 2.2202730178833008e-06,
+        "connectivity": 1.6242265701293945e-06,
+        "config": 0.010558933019638062,
+        "runtime": 0.00017529726028442383
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -256,7 +256,7 @@
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-15T03:51:37+00:00",
+      "recorded_at": "2026-12-15T03:49:58+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -264,19 +264,19 @@
         "cluster": "inline",
         "analysis": "5f387754030153f9cb2b7c9d1006b03382c56036525643bbcb6f3782f405785e"
       },
-      "total_s": 6.464677333831787,
-      "accounted_s": 6.2909999042749405,
-      "overhead_s": 0.17367742955684662,
+      "total_s": 6.840411826968193,
+      "accounted_s": 6.6671652644872665,
+      "overhead_s": 0.1732465624809265,
       "phases": {
-        "events loading (Study.run)": 5.079190522432327,
-        "events url map": 0.4340396821498871,
-        "figures build": 0.0014288872480392456,
-        "verdict": 0.0007818937301635742,
-        "report + figures": 0.7755589187145233
+        "events loading (Study.run)": 5.229230925440788,
+        "events url map": 0.5436175018548965,
+        "figures build": 0.0028272420167922974,
+        "verdict": 0.0012670010328292847,
+        "report + figures": 0.8902225941419601
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261215T035137Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261215T034958Z_validation.single.html"
   },
   "failures": []
 }
