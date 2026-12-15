@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Multimodal Physiological Dataset for Hand Gesture Classification for Prosthetic Control",
-  "description": "A multimodal physiological dataset for hand gesture classification aimed at prosthetic control, comprising 1,365 forearm-gesture recordings from 40 participants. It includes 840 simultaneous 13-channel EEG and 3-channel surface EMG motor-execution recordings and 525 EEG-only motor-imagery recordings, acquired with an OpenBCI Cyton + Daisy at a nominal 125 Hz. Seven gestures were each recorded in three sets, and the data are provided as a raw BrainVision BIDS conversion.",
-  "methods_description": "Recordings were acquired with an OpenBCI Cyton + Daisy (16 channels, nominal 125 Hz): 13 EEG channels over sensorimotor scalp and 3 surface EMG channels on the right forearm. Each recording is a continuous 45 s segment (5,625 samples) with one gesture label. Seven gestures were recorded in three sets for both motor execution and motor imagery. Raw CSV files were converted to BrainVision format with no signal processing.",
+  "description": "A multimodal physiological dataset for hand gesture classification aimed at prosthetic control. It contains 1,365 forearm-gesture recordings from 40 participants: 840 simultaneous 13-channel EEG and 3-channel surface EMG motor-execution recordings, and 525 13-channel EEG motor-imagery recordings. Data were acquired at 125 Hz with an OpenBCI Cyton + Daisy and converted to BrainVision BIDS without signal processing.",
+  "methods_description": "Recordings were acquired with an OpenBCI Cyton + Daisy (16 channels, nominal 125 Hz). Thirteen EEG channels covered sensorimotor scalp areas and three surface EMG channels were placed on the right forearm. Participants performed seven gestures (hand open/close, thumb, index, middle, ring and little finger movement, pen holding) in three sets, each as a continuous 45 s segment, in motor-execution and motor-imagery protocols.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,19 +32,21 @@
       "term": "EMG"
     },
     {
-      "term": "motor imagery"
-    },
-    {
-      "term": "motor execution"
-    },
-    {
       "term": "hand gesture classification"
     },
     {
       "term": "prosthetic control"
     },
     {
-      "term": "brain-computer interface"
+      "term": "motor imagery"
+    },
+    {
+      "term": "motor execution"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     }
   ],
   "related_identifiers": [
@@ -79,7 +81,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "afb3c7e03e9c560488ba4cdf16b523956df1e575d0a894214ca04b0b263fa6f0"
+  "source_hash": "369294734aa03e7dc7f5c7b27bc60191abb20ed278b91b7daed9e8c69c143b68"
 }
