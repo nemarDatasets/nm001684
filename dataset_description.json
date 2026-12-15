@@ -1,0 +1,35 @@
+{
+  "Name": "A Multimodal Physiological Dataset for Hand Gesture Classification for Prosthetic Control",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "2.0.0",
+  "Authors": [
+    "Omar Faruk",
+    "Md. Abu Sayed",
+    "K M Talha Nahiyan",
+    "Muhammad Abdul Kadir",
+    "Md. Sharjis Ibne Wadud",
+    "Md. Ibrahim Al Imran"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.34421721.v2",
+      "DOI": "10.6084/m9.figshare.34421721.v2",
+      "Version": "2"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://github.com/faruk-bmpt/EMG_EEG_BioZ_Dataset"
+  ],
+  "HowToAcknowledge": "Please cite the Figshare dataset record listed in SourceDatasets.",
+  "EthicsApprovals": [
+    "The research proposal entitled “Multi-model signal-based hand gesture classification using DL for prosthetic hand control” was reviewed and approved by the Ethical Review Committee of the Faculty of Biological Sciences, University of Dhaka, Bangladesh (Ref. No. 323/Biol. Scs.), on 12 October 2025."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "BrainVision BIDS conversion of the upstream raw OpenBCI CSV recordings; no signal processing applied"
+    }
+  ]
+}

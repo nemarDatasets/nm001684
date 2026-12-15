@@ -1,0 +1,14 @@
+{
+  "TaskName": "executionLittleFingerMovement",
+  "SamplingFrequency": 125,
+  "EEGChannelCount": 13,
+  "EMGChannelCount": 3,
+  "EEGReference": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 45.0,
+  "RecordingType": "continuous",
+  "Manufacturer": "OpenBCI",
+  "ManufacturersModelName": "Cyton + Daisy",
+  "TaskDescription": "Motor execution of gesture Little Finger Movement"
+}

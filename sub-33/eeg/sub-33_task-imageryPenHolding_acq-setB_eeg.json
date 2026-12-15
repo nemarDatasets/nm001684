@@ -1,0 +1,14 @@
+{
+  "TaskName": "imageryPenHolding",
+  "SamplingFrequency": 125,
+  "EEGChannelCount": 13,
+  "EMGChannelCount": 0,
+  "EEGReference": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 45.0,
+  "RecordingType": "continuous",
+  "Manufacturer": "OpenBCI",
+  "ManufacturersModelName": "Cyton + Daisy",
+  "TaskDescription": "Motor imagery of gesture Pen Holding"
+}
