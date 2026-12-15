@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001684-blue)](https://doi.org/10.82901/nemar.nm001684)
+
 # A Multimodal Physiological Dataset for Hand Gesture Classification for Prosthetic Control
 
 Raw (unfiltered as deposited) 125 Hz BrainVision BIDS conversion of 1,365 forearm-gesture recordings from 40 participants: 840 simultaneous 13-channel EEG + 3-channel surface EMG motor-execution recordings and 525 13-channel EEG motor-imagery recordings (OpenBCI Cyton + Daisy), from Figshare record 10.6084/m9.figshare.34421721.v2 (CC-BY-4.0).
