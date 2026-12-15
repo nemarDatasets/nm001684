@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Omar Faruk": {},
+    "Md. Abu Sayed": {
+      "orcid": "0009-0004-5821-4287"
+    },
+    "K M Talha Nahiyan": {
+      "orcid": "0009-0007-1149-9133"
+    },
+    "Muhammad Abdul Kadir": {
+      "orcid": "0000-0002-4535-9215"
+    },
+    "Md. Sharjis Ibne Wadud": {
+      "orcid": "0000-0001-5710-4933"
+    },
+    "Md. Ibrahim Al Imran": {
+      "orcid": "0009-0007-2256-7031"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.34421721.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001684",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001684",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "A Multimodal Physiological Dataset for Hand Gesture Classification for Prosthetic Control",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "435 MB (1366 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A multimodal physiological dataset for classifying forearm hand gestures for prosthetic control. It contains 1,365 recordings from 40 participants: simultaneous 13-channel EEG and 3-channel surface EMG during motor execution, and 13-channel EEG during motor imagery. Seven gestures were recorded in three sets each, using an OpenBCI Cyton + Daisy at 125 Hz. This is a BrainVision BIDS conversion of the raw upstream recordings.",
+  "methods_description": "Recordings were acquired with an OpenBCI Cyton + Daisy (16 channels, nominal 125 Hz). Thirteen EEG channels covered sensorimotor scalp sites and three surface EMG channels were placed on the right forearm. Each gesture was recorded as a continuous 45 s segment in three sets, for both motor execution (EEG+EMG) and motor imagery (EEG only). Seven gestures were used: hand open/close, thumb, index, middle, ring and little finger movement, and pen holding.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "hand gesture classification"
+    },
+    {
+      "term": "prosthetic control"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "motor execution"
+    },
+    {
+      "term": "brain-computer interface"
+    }
+  ],
+  "source_hash": "afb3c7e03e9c560488ba4cdf16b523956df1e575d0a894214ca04b0b263fa6f0"
+}
